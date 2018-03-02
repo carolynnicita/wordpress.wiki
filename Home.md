@@ -7,3 +7,7 @@ Why does each line in the code start with a "+" ?  (checking bash syntax)
 ### Comments about this repo
 
 In Bash scripts, comments are preceded by a hashtag: # comment
+
+### Tasks
+
+Add Git to the Amazon instance.
