@@ -11,3 +11,7 @@ In Bash scripts, comments are preceded by a hashtag: # comment
 ### Tasks
 
 Add Git to the Amazon instance.
+
+https://docs.aws.amazon.com/codecommit/latest/userguide/getting-started.html
+https://docs.aws.amazon.com/codecommit/latest/userguide/getting-started-cc.html
+https://stackoverflow.com/questions/4632749/how-to-push-to-git-on-ec2
